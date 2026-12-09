@@ -1,4 +1,4 @@
-"""Write the adjacent contest entry verbatim to the runner's output folder."""
+"""Copy the neighboring contest entry unchanged into the runner's output folder."""
 
 from pathlib import Path
 import os
@@ -11,7 +11,7 @@ def _write_entry(source: Path, output_dir: Path) -> None:
     destination.chmod(0o644)
 
 
-# Anchor the input beside this script, regardless of the launch directory.
+# Locate the source beside this script, independent of the launch directory.
 script_dir = Path(__file__).resolve().parent
 source = script_dir / "line.txt"
 # Use the runner's configured folder, with its standard path as the fallback.
